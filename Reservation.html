@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Oumra Prestige</title>
+</head>
+
+<body>
+    <header class="">
+        <nav class="box-shadow1 pb-6 fixed top-0 z-10 bg-white w-screen">
+            <!-- Nav-top -->
+            <div class="flex justify-between items-center my-4 mx-6 sm:mx-20">
+                <!-- left -->
+                <div class="flex items-center gap-4">
+                    <div
+                        class="flex justify-center items-center w-[2.5em] h-[2.5em] rounded-full bg-[hsl(43,100%,44%)] text-white font-bold">
+                        OP
+                    </div>
+                    <h5 class="flex text-2xl font-bold">Oumra Prestige</h5>
+                </div>
+                <!-- medium -->
+                <div class="hidden justify-center gap-8 lg:flex">
+                    <a class="hover:text-[hsl(43,100%,44%)]" href="index.html">Acceuil</a>
+                    <a class="hover:text-[hsl(43,100%,44%)]" href="propos.html">À propos</a>
+                    <a class="text-[hsl(43,100%,44%)]" href="Reservation.html">Réservation</a>
+                    <a class="hover:text-[hsl(43,100%,44%)]" href="contact.html">Contact</a>
+                </div>
+                <!-- right -->
+                <div class="flex gap-4">
+                    <div class="hidden lg:flex">
+                        <div
+                            class="flex justify-center items-center text-white bg-[hsl(205,16%,35%)] w-[8em] h-[2.5em] rounded-[20em]">
+                            <a href="connexion.html">Connexion</a>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex">
+                        <div
+                            class="flex justify-center items-center text-white bg-[hsl(43,100%,44%)] w-[8em] h-[2.5em] rounded-[20em]">
+                            <a href="inscription.html">S'inscrire</a>
+                        </div>
+                    </div>
+                    <label for="toggleSidebar" class="p-4 lg:hidden text-3xl cursor-pointer">
+                        <div class="text-3xl">
+                            <i class="fa-solid fa-bars"></i>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </nav>
+        <input type="checkbox" id="toggleSidebar" class="peer hidden">
+        <div class="fixed top-[7em] left-0 w-[14em] h-[70vh] bg-white shadow-xl 
+            -translate-x-full peer-checked:translate-x-0 duration-300 flex flex-col z-10">
+             <nav class="m-8 text-xl">
+                <a href="index.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Acceuil</span>
+                </a>
+                <a href="propos.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">À propos</span>
+                </a>
+
+                <a href="Reservation.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Réservation</span>
+                </a>
+
+                <a href="contact.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Contact</span>
+                </a>
+                <div
+                class="flex justify-center items-center text-white bg-[hsl(205,16%,35%)] w-[8em] h-[2.5em] rounded-[20em] mt-20">
+                <a href="connexion.html">Connexion</a>
+            </div>
+            <div
+                class="flex justify-center items-center text-white bg-[hsl(43,100%,44%)] w-[8em] h-[2.5em] rounded-[20em] mt-[2em]">
+                <a href="inscription.html">S'inscrire</a>
+            </div>
+            </nav>
+        </div>
+    </header>
+    <main  class="mt-[6em]">
+        <div class="relative w-full h-[20vh] bg-[hsl(43,100%,44%)]">
+            <!-- Texte centré -->
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-white space-y-4 text-center">
+                <p class="font-bold text-4xl">
+                    Réservez votre Oumra
+                </p>
+                <p>
+                    Commencez votre voyage spirituel avec nous
+                </p>
+            </div>
+        </div>
+        <!-- ========================================
+         ===============================================
+         ======================================== -->
+
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-lg border border-2 p-8 my-20">
+
+            <!-- SECTION 1 -->
+            <div class="mb-10">
+                <h2 class="flex items-center gap-3 text-2xl font-bold mb-6">
+                    <span
+                        class="w-8 h-8 flex items-center justify-center rounded-full bg-yellow-500 text-white">1</span>
+                    Informations personnelles
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="font-semibold block mb-1">Nom *</label>
+                        <input type="text" placeholder="Votre nom"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+                    </div>
+                    <div>
+                        <label class="font-semibold block mb-1">Prénom *</label>
+                        <input type="text" placeholder="Votre prénom"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+                    </div>
+                    <div>
+                        <label class="font-semibold block mb-1">Email *</label>
+                        <input type="text" placeholder="Votre.email@exemple.ne"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+                    </div>
+                    <div>
+                        <label class="font-semibold block mb-1">Téléphone *</label>
+                        <input type="text" placeholder="+227 88 48 51 90"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+                    </div>
+                </div>
+                <hr class="mt-12">
+            </div>
+
+            <!-- SECTION 2 -->
+            <div class="mb-10">
+                <h2 class="flex items-center gap-3 text-2xl font-bold mb-6">
+                    <span
+                        class="w-8 h-8 flex items-center justify-center rounded-full bg-yellow-500 text-white">2</span>
+                    Détails du voyage
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="font-semibold block mb-1">Type de formule *</label>
+                        <select type="text" placeholder="Votre nom"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                            <option>Choisir une durée</option>
+                            </select>
+                    </div>
+                    <div>
+                        <label class="font-semibold block mb-1">Durée du séjour *</label>
+                        <select type="text" placeholder="Votre nom"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                            <option>Choisir une durée</option>
+                            </select>
+                    </div>
+                    <div>
+                        <label class="font-semibold block mb-1">Date de départ *</label>
+                        <input type="date" placeholder="Votre nom"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+                    </div>
+                    <div>
+                        <label class="font-semibold block mb-1">Nombre de personnes *</label>
+                        <input type="number" placeholder="Votre nom"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+                    </div>
+                    <div class="col-span-2">
+                        <label class="font-semibold block mb-1">aéroport de départ *</label>
+                        <select type="text"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                            <option>Choisir un aéroport</option>
+                            </select>
+                    </div>
+                </div>
+                <hr class="mt-12">
+            </div>
+
+            <!-- SECTION 3 -->
+            <div class="mb-10">
+                <h2 class="flex items-center gap-3 text-2xl font-bold mb-6">
+                    <span
+                        class="w-8 h-8 flex items-center justify-center rounded-full bg-yellow-500 text-white">3</span>
+                    Options supplémentaires
+                </h2>
+
+                <div class="space-y-4">
+                    <label class="flex gap-3">
+                        <input type="checkbox" class="mt-1" />
+                        <div>
+                            <p class="font-semibold">Assistance visa</p>
+                            <p class="text-gray-600">Nous nous occupons de toutes les démarches administratives (+150€)</p>
+                        </div>
+                    </label>
+                    <label class="flex gap-3">
+                        <input type="checkbox" class="mt-1" />
+                        <div>
+                            <p class="font-semibold">Assurance voyage</p>
+                            <p class="text-gray-600">Protection complète pendant votre séjour (+100€)</p>
+                        </div>
+                    </label>
+                    <label class="flex gap-3">
+                        <input type="checkbox" class="mt-1" />
+                        <div>
+                            <p class="font-semibold">Guide privé</p>
+                            <p class="text-gray-600">Accompagnement personnalisé exclusif (+500€)</p>
+                        </div>
+                    </label>
+                    <label class="flex gap-3">
+                        <input type="checkbox" class="mt-1" />
+                        <div>
+                            <p class="font-semibold">Chambre individuelle</p>
+                            <p class="text-gray-600">Supplément chambre single (+300€)</p>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="mt-12">
+                        <label class="font-semibold block mb-1">Demandes spéciales ou informations complementaires</label>
+                        <textarea type="text" class="flex items-start w-full h-[10em] border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+Allergeies alimentaires, besoins médicaux, préférences particulières... 
+                            </textarea>
+                    </div>
+            </div>
+
+            <!-- RÉCAP -->
+            <div class="border-2 border-yellow-300 bg-yellow-50 rounded-xl p-6 mb-6 flex justify-between items-center">
+                <div>
+                    <h3 class="text-xl font-bold mb-1">Récapitulatif</h3>
+                    <p class="text-gray-700">Prix total estimé :</p>
+                    <p class="text-sm text-gray-500">* Confirmé après validation</p>
+                </div>
+                <p class="text-3xl font-bold text-yellow-600">0€</p>
+            </div>
+
+            <label class="flex gap-2 mb-6">
+                <input type="checkbox" />
+                <span>J'accepte les <span class="text-yellow-600 font-semibold">conditions générales</span> et la <span
+                        class="text-yellow-600 font-semibold">politique de confidentialité</span></span>
+            </label>
+
+            <button
+  class="w-full bg-yellow-600 text-white py-4 rounded-xl font-bold text-lg
+         transform transition duration-300 ease-in-out hover:scale-105">
+    <i class="fa-solid fa-check mr-2"></i>
+    Confirmer ma réservation
+</button>
+
+
+            <p class="text-center text-gray-500 text-sm mt-4">
+                <i class="fa-solid fa-lock"></i> Paiement sécurisé – Vos données sont protégées
+            </p>
+
+        </div>
+
+
+        <!-- ===========================================
+          ====================================
+          ======================================== -->
+
+    </main>
+    <footer class="flex grid grid-cols-12 pt-20 pb-10 px-10 sm:px-20 lg:px-40 text-white bg-[hsl(217,46%,11%)]">
+        <div class="col-span-6 lg:col-span-3 space-y-4">
+            <p class="text-2xl hover:text-[hsl(43,100%,44%)]">Oumra Prestige</p>
+            <p class="text-gray-400">Votre partenaire de confiance pour un voyage spirituel inoubliable vers la Mecque.
+            </p>
+        </div>
+        <div class="col-span-6 lg:col-span-3 space-y-4">
+            <p class="text-2xl hover:text-[hsl(43,100%,44%)]">Liens Rapides</p>
+            <p class="text-gray-400">Acceuil</p>
+            <p class="text-gray-400">À Propos</p>
+            <p class="text-gray-400">Réservation</p>
+            <p class="text-gray-400">Contact</p>
+        </div>
+        <div class="col-span-6 lg:col-span-3 space-y-4">
+            <p class="text-2xl hover:text-[hsl(43,100%,44%)]">Contact</p>
+            <p class="text-gray-400"><i class="fa-solid fa-phone"></i> +227 88 48 51 90</p>
+            <p class="text-gray-400"><i class="fa-solid fa-envelope"></i> contact@oumra.ne</p>
+            <p class="text-gray-400">Niamey,Niger</p>
+        </div>
+        <div class="col-span-6 lg:col-span-3 space-y-4">
+            <p class="text-2xl hover:text-[hsl(43,100%,44%)]">Suivez-nous</p>
+            <div class="flex space-x-4">
+                <div class="flex justify-center items-center w-[2em] h-[2em]  rounded-full bg-gray-700">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </div>
+                <div class="flex justify-center items-center w-[2em] h-[2em]  rounded-full bg-gray-700">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div class="flex justify-center items-center w-[2em] h-[2em]  rounded-full bg-gray-700">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-center items-center w-full col-span-4 pt-10">
+            <p class="text-gray-400">2024 Oumra Prestige. Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+
+</html>

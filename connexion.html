@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <title>Connexion</title>
+</head>
+
+
+<body>
+    <nav class="box-shadow1 pb-6 fixed top-0 z-10 bg-white w-screen">
+            <!-- Nav-top -->
+            <div class="flex justify-between items-center my-4 mx-6 sm:mx-20">
+                <!-- left -->
+                <div class="flex items-center gap-4">
+                    <div
+                        class="flex justify-center items-center w-[2.5em] h-[2.5em] rounded-full bg-[hsl(43,100%,44%)] text-white font-bold">
+                        OP
+                    </div>
+                    <h5 class="flex text-2xl font-bold">Oumra Prestige</h5>
+                </div>
+                <!-- medium -->
+                <div class="hidden justify-center gap-8 lg:flex">
+                    <a class="text-[hsl(43,100%,44%)]" href="index.html">Acceuil</a>
+                    <a class="hover:text-[hsl(43,100%,44%)]" href="propos.html">À propos</a>
+                    <a class="hover:text-[hsl(43,100%,44%)]" href="Reservation.html">Réservation</a>
+                    <a class="hover:text-[hsl(43,100%,44%)]" href="contact.html">Contact</a>
+                </div>
+                <!-- right -->
+                <div class="flex gap-4">
+                    <div class="hidden lg:flex">
+                        <div
+                            class="flex justify-center items-center text-white bg-[hsl(205,16%,35%)] w-[8em] h-[2.5em] rounded-[20em]">
+                            <a href="connexion.html">Connexion</a>
+                        </div>
+                    </div>
+                    <div class="hidden lg:flex">
+                        <div
+                            class="flex justify-center items-center text-white bg-[hsl(43,100%,44%)] w-[8em] h-[2.5em] rounded-[20em]">
+                            <a href="inscription.html">S'inscrire</a>
+                        </div>
+                    </div>
+                    <label for="toggleSidebar" class="p-4 lg:hidden text-3xl cursor-pointer">
+                        <div class="text-3xl">
+                            <i class="fa-solid fa-bars"></i>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </nav>
+         <input type="checkbox" id="toggleSidebar" class="peer hidden">
+        <div class="fixed top-[7em] left-0 w-[14em] h-[70vh] bg-white shadow-xl 
+            -translate-x-full peer-checked:translate-x-0 duration-300 flex flex-col z-10">
+             <nav class="m-8 text-xl">
+                <a href="index.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Acceuil</span>
+                </a>
+                <a href="propos.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">À propos</span>
+                </a>
+
+                <a href="Reservation.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Réservation</span>
+                </a>
+
+                <a href="contact.html" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Contact</span>
+                </a>
+                <div
+                class="flex justify-center items-center text-white bg-[hsl(205,16%,35%)] w-[8em] h-[2.5em] rounded-[20em] mt-20">
+                <a href="connexion.html">Connexion</a>
+            </div>
+            <div
+                class="flex justify-center items-center text-white bg-[hsl(43,100%,44%)] w-[8em] h-[2.5em] rounded-[20em] mt-[2em]">
+                <a href="inscription.html">S'inscrire</a>
+            </div>
+            </nav>
+        </div>
+    <div  class="bg-gray-100 min-h-screen flex flex-col items-center justify-center px-4 mt-[6em]">
+    <!-- CARD -->
+    <div class="w-full max-w-xl bg-white rounded-2xl shadow-xl p-8">
+
+        <!-- ICON -->
+        <div class="flex justify-center mb-4">
+            <div class="w-16 h-16 rounded-full bg-yellow-500 flex items-center justify-center">
+                <i class="fa-regular fa-user text-white text-2xl"></i>
+            </div>
+        </div>
+
+        <!-- TITLE -->
+        <h1 class="text-3xl font-bold text-center text-gray-800">Bon retour !</h1>
+        <p class="text-center text-gray-500 mt-2">Connectez-vous à votre compte</p>
+
+        <!-- FORM -->
+        <form action="index.html" class="mt-8 space-y-5">
+
+            <!-- EMAIL -->
+            <div>
+                <label class="font-semibold text-gray-700">Email</label>
+                <input required type="email" placeholder="votre.email@exemple.fr"
+                    class="w-full mt-1 border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+            </div>
+
+            <!-- PASSWORD -->
+            <div>
+                <label class="font-semibold text-gray-700">Mot de passe</label>
+                <input required type="password" placeholder="••••••••"
+                    class="w-full mt-1 border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+            </div>
+
+            <!-- OPTIONS -->
+            <div class="flex items-center justify-between text-sm">
+                <label class="flex items-center gap-2 text-gray-600">
+                    <input type="checkbox" class="accent-yellow-500" />
+                    Se souvenir de moi
+                </label>
+                <a href="#" class="text-yellow-600 font-semibold hover:underline">Mot de passe oublié ?</a>
+            </div>
+
+            <!-- BUTTON -->
+            <button type="submit"
+                class="w-full bg-yellow-600 hover:bg-yellow-700 text-white py-4 rounded-xl font-bold text-lg transition-transform duration-200 hover:scale-[1.02]">
+                Se connecter
+            </button>
+
+            <!-- DIVIDER -->
+            <div class="flex items-center gap-4 my-6">
+                <hr class="flex-1" />
+                <span class="text-gray-400 text-sm">OU</span>
+                <hr class="flex-1" />
+            </div>
+
+            <!-- GOOGLE -->
+            <button type="button"
+                class="w-full border rounded-lg py-3 flex items-center justify-center gap-3 hover:bg-gray-50">
+                <i class="fa-brands fa-google"></i>
+                Continuer avec Google
+            </button>
+
+            <!-- FACEBOOK -->
+            <button type="button"
+                class="w-full border rounded-lg py-3 flex items-center justify-center gap-3 hover:bg-gray-50">
+                <i class="fa-brands fa-facebook text-blue-600"></i>
+                Continuer avec Facebook
+            </button>
+
+            <!-- SIGN UP -->
+            <p class="text-center text-gray-600 mt-4">
+                Vous n'avez pas de compte ?
+                <a href="inscription.html" class="text-yellow-600 font-semibold hover:underline">S'inscrire</a>
+            </p>
+
+        </form>
+    </div>
+    <p class="text-center text-gray-500 text-sm mt-4">
+                <i class="fa-solid fa-lock"></i> Paiement sécurisé – Vos données sont protégées
+            </p>
+    
+            </div>
+</body>
+
+</html>
